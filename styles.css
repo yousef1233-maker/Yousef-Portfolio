@@ -1,0 +1,394 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@700&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+body{
+    background-color: #141923;
+}
+
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 3rem;
+    max-width: 1500px;
+    margin: auto;
+}
+header img{
+    height: 100px;
+    width:150px;
+    text-shadow: 0 4px 20px rgba(0, 173, 181, 0.25);
+}
+header ul{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 4rem;
+    list-style-type: none;
+}
+header a{
+    color: #00adb5;
+    font-size: 1.3rem;
+    text-decoration: none;
+    text-transform: capitalize;
+    transition: 0.2s;
+}
+header a:hover{
+    color: #0eeaf5;
+}
+hr{
+    opacity: 20%;
+}
+
+
+.hero{
+    display: flex;
+    flex-direction: column;
+    gap: 5rem;
+    max-width: 1500px;
+    margin: 8rem auto;
+}
+
+.who{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 4rem;
+    margin: 7rem;
+}
+.who img{
+    height: 600px;
+    width: 600px;
+}
+.who .textbox{
+    display: flex;
+    flex-direction: column;
+}
+.textbox p{
+    font-size: 2rem;
+    color: #fff;
+}
+.textbox .title{
+    display: flex;
+    flex-direction: column;
+    text-transform: capitalize;
+    gap: 1rem;
+    color: #00adb5;
+}
+.title h1{
+    font-size: 6rem;
+    color: #0eeaf5;
+    text-shadow: 0 4px 20px rgba(0, 173, 181, 0.25);
+}
+.title h3{
+    font-size: 3rem;
+}
+
+
+.aboutMe{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 4rem;
+    margin: 7rem;
+}
+.aboutMe img{
+    height: 600px;
+    width: 600px;
+}
+.aboutMe .textbox{
+    display: flex;
+    flex-direction: column;
+    gap: 4rem;
+}
+.aboutMe h1{
+    font-size: 6rem;
+    text-transform: capitalize;
+    color: #0eeaf5;
+    text-shadow: 0 4px 20px rgba(0, 173, 181, 0.25);
+}
+.aboutMe p{
+    font-size: 1.5rem;
+}
+
+
+
+.myWorks{
+    background-image: url(images/repaetBG.png);
+    padding: 10rem;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    align-items: left;
+}
+.myWorks h1{
+    color: #0eeaf5;
+    text-transform: capitalize;
+    font-size: 6rem;
+    text-shadow: 0 4px 20px rgba(0, 173, 181, 0.25);
+}
+.myWorks ul{
+    display: flex;
+    gap: 2rem;
+}
+.myWorks li{
+    background: #0e64682d;
+    border-radius: 20px;
+    display: flex;
+    gap: 2rem;
+    flex-direction: column;
+    align-items: center;
+    padding:2rem;
+    cursor: pointer;
+    transition: 0.2s;
+}
+.myWorks li:hover{
+    transform: scale(1.1);
+}
+.myWorks li img{
+    height: 250px;
+    width: 250px;
+}
+.myWorks li a{
+    text-decoration: none;
+    text-transform: capitalize;
+    color: #fff;
+    font-size: 2rem;
+}
+
+
+footer{
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding: 1.5rem;
+    gap: 2rem;
+    background: #00acb57a;
+}
+footer .social{
+    display: flex;
+    gap: 1rem;
+}
+footer p{
+    color: #fff;
+}
+footer .social img{
+    height: 50px;
+    width: 50px;
+    transition: 0.1s;
+    cursor: pointer;
+}
+footer .social img:hover{
+    transform: scale(1.1);
+}
+
+
+
+
+
+
+@media (max-width: 1025px){
+    *{
+    padding: 0;
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body{
+    background-color: #141923;
+    width: 100%;
+}
+
+    header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 2rem;
+    max-width: 900px;
+    margin: auto;
+}
+body{
+    width: 100%;
+}
+header img{
+    height: 70px;
+    width: 100px;
+    
+}
+header ul{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 1.3rem;
+    list-style-type: none;
+}
+header a{
+    color: #00adb5;
+    font-size: 0.6rem;
+    text-decoration: none;
+    text-transform: capitalize;
+    transition: 0.2s;
+}
+header a:hover{
+    color: #0eeaf5;
+}
+hr{
+    opacity: 20%;
+}
+
+.hero{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 20rem;
+    max-width: 900px;
+    margin: auto;
+}
+
+.who{
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: center;
+    gap: 4rem;
+    margin: 3rem 1.5rem;
+}
+.who img{
+    max-width: 100%;
+    height: auto;
+}
+.who .textbox{
+    display: flex;
+    flex-direction: column;
+}
+.textbox p{
+    font-size: 2rem;
+    color: #fff;
+}
+.textbox .title{
+    display: flex;
+    flex-direction: column;
+    text-transform: capitalize;
+    gap: 1rem;
+    color: #00adb5;
+}
+.title h1{
+    font-size: 3rem;
+    color: #0eeaf5;
+    text-shadow: 0 4px 20px rgba(0, 173, 181, 0.25);
+}
+.title h3{
+    font-size: 1.5rem;
+}
+
+
+.aboutMe{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4rem;
+    margin: 3rem 1.5rem;
+}
+.aboutMe img{
+    max-width: 100%;
+    height: auto;
+}
+.aboutMe .textbox{
+    display: flex;
+    flex-direction: column;
+    gap: 4rem;
+}
+.aboutMe h1{
+    font-size: 3.5rem;
+    text-transform: capitalize;
+    color: #0eeaf5;
+    text-shadow: 0 4px 20px rgba(0, 173, 181, 0.25);
+}
+.aboutMe p{
+    font-size: 1.5rem;
+}
+
+
+
+.myWorks{
+    background-image: url(images/repaetBG.png);
+    padding: 4rem 2rem;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    align-items: center;
+}
+.myWorks h1{
+    color: #0eeaf5;
+    text-transform: capitalize;
+    font-size: 3rem;
+    text-shadow: 0 4px 20px rgba(0, 173, 181, 0.25);
+}
+.myWorks ul{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+.myWorks li{
+    background: #0e64682d;
+    border-radius: 20px;
+    display: flex;
+    gap: 2rem;
+    flex-direction: column;
+    align-items: center;
+    padding:2rem;
+    cursor: pointer;
+    transition: 0.2s;
+}
+.myWorks li:hover{
+    transform: scale(1.1);
+}
+.myWorks li img{
+    height: 250px;
+    width: 250px;
+}
+.myWorks li a{
+    text-decoration: none;
+    text-transform: capitalize;
+    color: #fff;
+    font-size: 2rem;
+}
+
+
+footer{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding: 1.5rem;
+    gap: 2rem;
+    background: #00acb57a;
+}
+footer .social{
+    display: flex;
+    gap: 1rem;
+}
+footer p{
+    color: #fff;
+}
+footer .social img{
+    height: 50px;
+    width: 50px;
+    transition: 0.1s;
+    cursor: pointer;
+}
+footer .social img:hover{
+    transform: scale(1.1);
+}
+}
+
